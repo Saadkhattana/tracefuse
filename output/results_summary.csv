@@ -1,0 +1,31 @@
+run,instructions_cov_%,edge_cov_%,functions_exec,risky_calls_exec,dynamic_steps,crashed,hijack_detected,verdict
+Air_vuln__fmt,63.0,59.8,2/4,3/7,58,False,False,
+Air_vuln__hijack,60.9,58.7,2/4,4/7,61,True,True,Attacker-controlled bytes stack top ([rsp]) mein mil gaye (classic return-address / stack overflow).
+Air_vuln__overflow,60.9,58.7,2/4,4/7,62,True,False,"Crash/stall hua, lekin attacker-controlled bytes ka saboot ascii check mein nahi mila — manually trace check karo."
+Air_vuln__safe,65.2,62.0,2/4,4/7,60,False,False,
+demo__crash,79.7,77.3,3/4,5/7,60,False,False,
+demo__hijack,79.7,77.3,3/4,5/7,60,True,True,Attacker-controlled bytes stack top ([rsp]) mein mil gaye (classic return-address / stack overflow).
+demo__safe,87.0,83.3,3/4,6/7,60,False,False,
+fmt_safe,100.0,92.3,2/2,1/1,27,,,
+test1,89.8,87.2,3/4,1/1,138,,,
+test2_vuln,77.4,75.0,2/3,2/3,24,,,
+test3_loop,94.4,86.1,2/2,1/2,84,,,
+test4_overflow__attack2,89.3,85.2,2/2,1/1,200000,False,False,
+test4_overflow__attack3,89.3,85.2,2/2,1/1,30,True,True,Attacker-controlled bytes stack top ([rsp]) mein mil gaye (classic return-address / stack overflow).
+test4_overflow__attack,89.3,85.2,2/2,1/1,200000,False,False,
+test4_overflow__fuzz_empty,46.4,44.4,1/2,0/1,13,False,False,
+test4_overflow__fuzz_exact16,100.0,92.6,2/2,1/1,33,True,True,Attacker-controlled bytes stack top ([rsp]) mein mil gaye (classic return-address / stack overflow).
+test4_overflow__fuzz_fmt_leak,96.4,88.9,2/2,1/1,32,True,True,Attacker-controlled bytes stack top ([rsp]) mein mil gaye (classic return-address / stack overflow).
+test4_overflow__fuzz_fmt_write,100.0,92.6,2/2,1/1,28,False,False,
+test4_overflow__fuzz_mixed,89.3,85.2,2/2,1/1,26,True,False,"Crash/stall hua, lekin attacker-controlled bytes ka saboot ascii check mein nahi mila — manually trace check karo."
+test4_overflow__fuzz_overflow_100,89.3,85.2,2/2,1/1,30,True,True,Attacker-controlled bytes stack top ([rsp]) mein mil gaye (classic return-address / stack overflow).
+test4_overflow__fuzz_overflow_24,89.3,85.2,2/2,1/1,43,True,True,Attacker-controlled bytes stack top ([rsp]) mein mil gaye (classic return-address / stack overflow).
+test4_overflow__fuzz_overflow_40,89.3,85.2,2/2,1/1,30,True,True,Attacker-controlled bytes stack top ([rsp]) mein mil gaye (classic return-address / stack overflow).
+test4_overflow__fuzz_short,100.0,92.6,2/2,1/1,28,False,False,
+test4_overflow,89.3,85.2,2/2,1/1,26,,,
+test5_fmtstring__attack,100.0,92.3,2/2,1/1,27,,,
+test5_fmtstring__safe,100.0,92.3,2/2,1/1,27,,,
+test5_fmtstring,100.0,92.3,2/2,1/1,27,,,
+test6_branch__big,52.3,50.6,2/5,2/5,64,False,False,
+test6_branch__even,56.8,55.2,2/5,2/5,68,False,False,
+test6_branch__odd,55.7,54.0,2/5,2/5,67,False,False,

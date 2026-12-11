@@ -1,0 +1,6 @@
+capstone
+pyelftools
+streamlit
+networkx
+matplotlib
+pandas
